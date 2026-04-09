@@ -123,7 +123,7 @@ export function Hero() {
               size="lg"
               className="glass glass-hover group"
             >
-              <a href="/resume.pdf" download>
+              <a href="/Amit--kumar.pdf" download>
                 <Download className="mr-2 h-4 w-4 transition-transform group-hover:-translate-y-0.5" />
                 Resume
               </a>
