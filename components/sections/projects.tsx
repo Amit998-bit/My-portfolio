@@ -12,7 +12,7 @@ import erayaimg from '../../public/projects/eraya-img.png'
 import banson from '../../public/projects/banson.co.in.png'
 import kimpex from '../../public/projects/kimpex-img.png'
 import mohit from '../../public/projects/mohit-img.png'
-import admin from '../../public/projects/mohit-img.png'
+import admin from '../../public/projects/admin.png'
 
 
 
