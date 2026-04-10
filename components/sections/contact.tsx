@@ -30,7 +30,7 @@ const contactInfo = [
   {
     icon: Github,
     label: 'GitHub',
-    value: 'github.com/amitkumar',
+    value: 'github.com/Amit998-bit',
     href: 'https://github.com/Amit998-bit',
   },
 ]
